@@ -27,7 +27,9 @@ App runs at http://localhost:3000.
 
 ## How Playwright MCP is configured
 
-`.claude/settings.json` is automatically read by Claude Code when you open this project directory. It registers `@playwright/mcp` as an MCP server, so Playwright browser tools are available immediately — no manual setup required.
+`.mcp.json` in the project root is automatically read by Claude Code when you open this project directory. It registers `@playwright/mcp` as an MCP server, so Playwright browser tools are available immediately — no manual setup required.
+
+When Claude Code detects `.mcp.json` for the first time, it will prompt you to approve the server. Accept the prompt to enable it.
 
 `mcp-config.json` in the project root is a reference copy of the same config (useful for other MCP-compatible clients or documentation purposes).
 

@@ -1,0 +1,16 @@
+- generic [active] [ref=e1]:
+  - paragraph
+  - generic [ref=e2]:
+    - paragraph [ref=e3]:
+      - strong [ref=e4]: "Title:"
+      - text: What is MCP?
+    - paragraph [ref=e5]:
+      - strong [ref=e6]: "Body:"
+      - text: MCP (Model Context Protocol) is an open standard that lets AI models use external tools and services.
+  - generic [ref=e7]:
+    - link "Edit this post" [ref=e8] [cursor=pointer]:
+      - /url: /posts/2/edit
+    - text: "|"
+    - link "Back to posts" [ref=e9] [cursor=pointer]:
+      - /url: /posts
+    - button "Destroy this post" [ref=e11]

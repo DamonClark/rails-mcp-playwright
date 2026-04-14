@@ -1,0 +1,16 @@
+- generic [active] [ref=e14]:
+  - paragraph [ref=e15]: Post was successfully created.
+  - generic [ref=e16]:
+    - paragraph [ref=e17]:
+      - strong [ref=e18]: "Title:"
+      - text: Hello from Playwright MCP
+    - paragraph [ref=e19]:
+      - strong [ref=e20]: "Body:"
+      - text: this post was created by claude using browser automation
+  - generic [ref=e21]:
+    - link "Edit this post" [ref=e22] [cursor=pointer]:
+      - /url: /posts/4/edit
+    - text: "|"
+    - link "Back to posts" [ref=e23] [cursor=pointer]:
+      - /url: /posts
+    - button "Destroy this post" [ref=e25]

@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - heading "New post" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Title
+      - textbox "Title" [ref=e6]
+    - generic [ref=e7]:
+      - generic [ref=e8]: Body
+      - textbox "Body" [ref=e9]
+    - button "Create Post" [ref=e11]
+  - link "Back to posts" [ref=e13] [cursor=pointer]:
+    - /url: /posts

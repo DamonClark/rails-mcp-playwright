@@ -1,0 +1,46 @@
+- generic [active] [ref=e1]:
+  - paragraph
+  - heading "Posts" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - paragraph [ref=e5]:
+        - strong [ref=e6]: "Title:"
+        - text: Welcome to Playwright MCP
+      - paragraph [ref=e7]:
+        - strong [ref=e8]: "Body:"
+        - text: This is the first post in our demo Rails app. Playwright MCP lets AI assistants control a real browser.
+    - paragraph [ref=e9]:
+      - link "Show this post" [ref=e10] [cursor=pointer]:
+        - /url: /posts/1
+    - generic [ref=e11]:
+      - paragraph [ref=e12]:
+        - strong [ref=e13]: "Title:"
+        - text: What is MCP?
+      - paragraph [ref=e14]:
+        - strong [ref=e15]: "Body:"
+        - text: MCP (Model Context Protocol) is an open standard that lets AI models use external tools and services.
+    - paragraph [ref=e16]:
+      - link "Show this post" [ref=e17] [cursor=pointer]:
+        - /url: /posts/2
+    - generic [ref=e18]:
+      - paragraph [ref=e19]:
+        - strong [ref=e20]: "Title:"
+        - text: Rails + AI
+      - paragraph [ref=e21]:
+        - strong [ref=e22]: "Body:"
+        - text: Rails 8 is a great pairing with AI tooling. This project shows how Claude can browse and interact with your app.
+    - paragraph [ref=e23]:
+      - link "Show this post" [ref=e24] [cursor=pointer]:
+        - /url: /posts/3
+    - generic [ref=e25]:
+      - paragraph [ref=e26]:
+        - strong [ref=e27]: "Title:"
+        - text: Created by AI
+      - paragraph [ref=e28]:
+        - strong [ref=e29]: "Body:"
+        - text: this post was created by claude using browser automation
+    - paragraph [ref=e30]:
+      - link "Show this post" [ref=e31] [cursor=pointer]:
+        - /url: /posts/4
+  - link "New post" [ref=e32] [cursor=pointer]:
+    - /url: /posts/new

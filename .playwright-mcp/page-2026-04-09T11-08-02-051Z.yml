@@ -1,0 +1,36 @@
+- generic [active] [ref=e12]:
+  - paragraph [ref=e13]: Post was successfully destroyed.
+  - heading "Posts" [level=1] [ref=e14]
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]:
+        - strong [ref=e18]: "Title:"
+        - text: Welcome to Playwright MCP
+      - paragraph [ref=e19]:
+        - strong [ref=e20]: "Body:"
+        - text: This is the first post in our demo Rails app. Playwright MCP lets AI assistants control a real browser.
+    - paragraph [ref=e21]:
+      - link "Show this post" [ref=e22] [cursor=pointer]:
+        - /url: /posts/1
+    - generic [ref=e23]:
+      - paragraph [ref=e24]:
+        - strong [ref=e25]: "Title:"
+        - text: Rails + AI
+      - paragraph [ref=e26]:
+        - strong [ref=e27]: "Body:"
+        - text: Rails 8 is a great pairing with AI tooling. This project shows how Claude can browse and interact with your app.
+    - paragraph [ref=e28]:
+      - link "Show this post" [ref=e29] [cursor=pointer]:
+        - /url: /posts/3
+    - generic [ref=e30]:
+      - paragraph [ref=e31]:
+        - strong [ref=e32]: "Title:"
+        - text: Created by AI
+      - paragraph [ref=e33]:
+        - strong [ref=e34]: "Body:"
+        - text: this post was created by claude using browser automation
+    - paragraph [ref=e35]:
+      - link "Show this post" [ref=e36] [cursor=pointer]:
+        - /url: /posts/4
+  - link "New post" [ref=e37] [cursor=pointer]:
+    - /url: /posts/new

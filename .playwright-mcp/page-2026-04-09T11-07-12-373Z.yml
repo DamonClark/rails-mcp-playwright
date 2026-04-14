@@ -1,0 +1,16 @@
+- generic [active] [ref=e1]:
+  - heading "Editing post" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Title
+      - textbox "Title" [ref=e6]: Hello from Playwright MCP
+    - generic [ref=e7]:
+      - generic [ref=e8]: Body
+      - textbox "Body" [ref=e9]: this post was created by claude using browser automation
+    - button "Update Post" [ref=e11]
+  - generic [ref=e12]:
+    - link "Show this post" [ref=e13] [cursor=pointer]:
+      - /url: /posts/4
+    - text: "|"
+    - link "Back to posts" [ref=e14] [cursor=pointer]:
+      - /url: /posts

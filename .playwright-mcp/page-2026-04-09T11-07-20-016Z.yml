@@ -1,0 +1,16 @@
+- generic [active] [ref=e15]:
+  - paragraph [ref=e16]: Post was successfully updated.
+  - generic [ref=e17]:
+    - paragraph [ref=e18]:
+      - strong [ref=e19]: "Title:"
+      - text: Created by AI
+    - paragraph [ref=e20]:
+      - strong [ref=e21]: "Body:"
+      - text: this post was created by claude using browser automation
+  - generic [ref=e22]:
+    - link "Edit this post" [ref=e23] [cursor=pointer]:
+      - /url: /posts/4/edit
+    - text: "|"
+    - link "Back to posts" [ref=e24] [cursor=pointer]:
+      - /url: /posts
+    - button "Destroy this post" [ref=e26]
